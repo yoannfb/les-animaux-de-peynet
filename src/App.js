@@ -1,5 +1,6 @@
 import React from 'react';
 import ContactForm from './components/ContactForm';
+import HeroText from './components/HeroText';
 
 
 function App() {
@@ -19,25 +20,27 @@ function App() {
         </nav>
       </header>
 
-    {/* Hero Section */}
-    <section className="relative h-64 md:h-96 lg:h-[500px] overflow-hidden">
-      <img 
-        src="/hero-animaux.jpg" 
-        alt="Les animaux de Peynet" 
-        className="absolute inset-0 w-full h-full object-contain bg-gradient-to-r from-indigo-500 to-purple-600 z-10"
-      />
-      <div className="absolute inset-0 bg-black bg-opacity-40 z-20"></div>
+{/* Hero Section */}
+<section className="relative h-screen overflow-hidden">
+  
+  {/* Vidéo en background */}
+  <video 
+    autoPlay 
+    loop 
+    muted 
+    playsInline
+    className="absolute inset-0 w-full h-full object-cover"
+  >
+    <source src="/dogrunning2.mp4" type="video/mp4" />
+    Votre navigateur ne supporte pas les vidéos HTML5.
+  </video>
+  
+  {/* Overlay sombre pour lisibilité du texte */}
+  <div className="absolute inset-0 bg-black bg-opacity-40 z-20"></div>
 
-
-
-      <div className="relative container mx-auto px-4 h-full flex flex-col justify-center items-center text-center z-30">
-        <h2 className="text-5xl font-bold mb-4 text-white drop-shadow-lg">Les Animaux de Peynet</h2>
-        <p className="text-xl mb-8 text-white drop-shadow-lg">Votre Pet-Sitter de confiance</p>
-        <a href="#contact" className="bg-white text-indigo-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition">
-          Demander un devis
-        </a>
-      </div>
-    </section>
+   {/* Texte avec effet typewriter */}
+  <HeroText />
+</section>
 
       {/* Services Section */}
       <section id="services" className="py-16 bg-white">
@@ -78,6 +81,17 @@ function App() {
           </div>
         </div>
       </section>
+
+{/* Localisation */}
+<section id="zones" className="py-16 bg-gray-100">
+  <div className="container mx-auto px-4">
+    <img
+        src="/localisation.png" 
+        alt="Les animaux de Peynet" 
+        className="max-w-full h-auto rounded-lg shadow-lg"
+    />
+  </div>
+</section>
 
 {/* Contact Section */}
 <section id="contact" className="py-16 bg-white">
