@@ -3,6 +3,7 @@ import ContactForm from './components/ContactForm';
 import HeroText from './components/HeroText';
 
 
+
 function App() {
   return (
     <div className="min-h-screen bg-gray-50">
@@ -47,20 +48,20 @@ function App() {
         <div className="container mx-auto px-4">
           <h2 className="text-4xl font-bold text-center mb-12 text-gray-800">Mes Services</h2>
           <div className="grid md:grid-cols-3 gap-8">
-            <div className="bg-gray-50 p-8 rounded-lg shadow-md hover:shadow-xl transition">
-              <div className="text-4xl mb-4">🏠</div>
-              <h3 className="text-xl font-bold mb-3 text-gray-800">Garde à domicile</h3>
+            <div className="bg-gray-50 p-8 rounded-lg shadow-md hover:shadow-2xl hover:-translate-y-2 hover:bg-gradient-to-br hover:from-indigo-50 hover:to-purple-50 transition-all duration-300 group cursor-pointer">
+              <div className="text-4xl mb-4 group-hover:scale-110 group-hover:rotate-6 transition-all duration-300">🏠</div>
+              <h3 className="text-xl font-bold mb-3 text-gray-800 group-hover:text-indigo-600 transition-colors duration-300">Garde à domicile</h3>
               <p className="text-gray-600">Votre animal reste dans son environnement familier</p>
             </div>
-            <div className="bg-gray-50 p-8 rounded-lg shadow-md hover:shadow-xl transition">
-              <div className="text-4xl mb-4">⏰</div>
-              <h3 className="text-xl font-bold mb-3 text-gray-800">Visites quotidiennes</h3>
+            <div className="bg-gray-50 p-8 rounded-lg shadow-md hover:shadow-2xl hover:-translate-y-2 hover:bg-gradient-to-br hover:from-indigo-50 hover:to-purple-50 transition-all duration-300 group cursor-pointer">
+              <div className="text-4xl mb-4 group-hover:scale-110 group-hover:rotate-6 transition-all duration-300">⏰</div>
+              <h3 className="text-xl font-bold mb-3 text-gray-800 group-hover:text-indigo-600 transition-colors duration-300">Visites quotidiennes</h3>
               <p className="text-gray-600">Une ou plusieurs visites selon vos besoins</p>
             </div>
-            <div className="bg-gray-50 p-8 rounded-lg shadow-md hover:shadow-xl transition">
-              <div className="text-4xl mb-4">📸</div>
-              <h3 className="text-xl font-bold mb-3 text-gray-800">Photos & nouvelles</h3>
-              <p className="text-gray-600">Recevez des nouvelles régulières</p>
+            <div className="bg-gray-50 p-8 rounded-lg shadow-md hover:shadow-2xl hover:-translate-y-2 hover:bg-gradient-to-br hover:from-indigo-50 hover:to-purple-50 transition-all duration-300 group cursor-pointer">
+              <div className="text-4xl mb-4 group-hover:scale-110 group-hover:rotate-6 transition-all duration-300">🐾</div>
+              <h3 className="text-xl font-bold mb-3 text-gray-800 group-hover:text-indigo-600 transition-colors duration-300">Soins Spécifiques</h3>
+              <p className="text-gray-600">Communication animale, rendez-vous vétérinaire, éducateur,...</p>
             </div>
           </div>
         </div>
@@ -82,16 +83,45 @@ function App() {
         </div>
       </section>
 
-{/* Localisation */}
-<section id="zones" className="py-16 bg-gray-100">
-  <div className="container mx-auto px-4">
-    <img
-        src="/localisation.png" 
-        alt="Les animaux de Peynet" 
-        className="max-w-full h-auto rounded-lg shadow-lg"
-    />
-  </div>
-</section>
+      {/* Localisation */}
+      <section id="zones" className="py-16 bg-pink-100">
+        <div className="container mx-auto px-4">
+          <div className="max-w-3xl mx-auto text-center">
+            <h2 className="text-4xl font-bold mb-6 text-gray-800">Zone d'Interventions</h2>
+            <p className="text-lg text-gray-600 mb-8">
+          Eloise et communes environnantes (rayon 20km)
+          </p>
+            
+          <div className="rounded-lg overflow-hidden shadow-2xl">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15554.453537556436!2d5.838199396465925!3d46.08361927490531!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x478c825cce7e5373%3A0x1db4c523f815deb1!2zw4lsb2lzZQ!5e0!3m2!1sfr!2sfr!4v1764968525784!5m2!1sfr!2sfr"
+              width="100%"
+              height="450"
+              style={{ border: 0 }}
+              allowFullScreen=""
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              title="Zone d'intervention - Eloise"
+            ></iframe>
+          </div>
+      
+          <div className="mt-8 grid md:grid-cols-3 gap-6 text-left">
+            <div className="bg-white p-6 rounded-lg shadow-md">
+              <h3 className="font-bold text-lg mb-2 text-indigo-600">📍 Secteur principal</h3>
+              <p className="text-gray-600">Eloise et alentours</p>
+            </div>
+            <div className="bg-white p-6 rounded-lg shadow-md">
+              <h3 className="font-bold text-lg mb-2 text-indigo-600">🚗 Rayon d'action</h3>
+              <p className="text-gray-600">Jusqu'à 20 km autour</p>
+            </div>
+            <div className="bg-white p-6 rounded-lg shadow-md">
+              <h3 className="font-bold text-lg mb-2 text-indigo-600">💬 Sur demande</h3>
+              <p className="text-gray-600">Autres secteurs possibles</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
 {/* Contact Section */}
 <section id="contact" className="py-16 bg-white">
